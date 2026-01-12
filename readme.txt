@@ -1,0 +1,1 @@
+The dataset contains segmented images from professional swimming competitions, used by algorithms for real-time swimmer tracking.
